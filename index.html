@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Corrida Noturna</title>
+<style>
+    body {
+        background: #0b0f1a;
+        color: #fff;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .game {
+        background: #121a2b;
+        padding: 25px;
+        border-radius: 12px;
+        width: 400px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+        text-align: center;
+        color: #00d4ff;
+    }
+
+    p {
+        line-height: 1.5;
+    }
+
+    .choices button {
+        width: 100%;
+        margin-top: 10px;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        background: #00d4ff;
+        color: #000;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .choices button:hover {
+        background: #00a3cc;
+    }
+
+    .result {
+        margin-top: 20px;
+        padding: 10px;
+        background: #1f2a44;
+        border-radius: 8px;
+    }
+</style>
+</head>
+<body>
+
+<div class="game">
+    <h1>🏁 Corrida Noturna</h1>
+    
+    <p>
+        Você está dentro do seu carro esportivo, parado em um sinal vermelho.
+        O motor ronca baixo. De repente, sirenes ecoam atrás de você 🚨<br><br>
+        <strong>A polícia está vindo.</strong><br><br>
+        O que você faz?
+    </p>
+
+    <div class="choices">
+        <button onclick="choice(1)">Acelerar e fugir pelas ruas principais</button>
+        <button onclick="choice(2)">Virar à direita para um bairro escuro</button>
+        <button onclick="choice(3)">Desligar os faróis e se esconder</button>
+    </div>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script>
+function choice(option) {
+    let result = document.getElementById("result");
+
+    if(option === 1){
+        result.innerHTML = "🚗💨 Você acelera ao máximo! A perseguição começa intensa... mas você é rápido o suficiente e consegue fugir!";
+    }
+    else if(option === 2){
+        result.innerHTML = "🌑 Você entra no bairro escuro... ruas estreitas! A polícia se aproxima... mas você encontra um atalho secreto e escapa!";
+    }
+    else if(option === 3){
+        result.innerHTML = "🕶️ Você apaga os faróis e se esconde... mas a polícia te encontra! 🚓 Você foi capturado.";
+    }
+}
+</script>
+
+</body>
+</html>
